@@ -77,6 +77,7 @@ API automation project using Java, REST Assured, TestNG, and configuration manag
 ### 🔹 API Testing with Postman
 
 Postman collection for testing Todo API endpoints including user registration, creating todos, updating todos, deleting todos, and using environment variables.
+
 **Tech:** Postman, REST API, JSON, Environment Variables
 
 ---
@@ -93,7 +94,7 @@ Collaborated with a testing team on a DEPI graduation project focused on softwar
 
 My role focused on manual testing, including writing test cases, creating test scenarios, reporting bugs, executing tests, and contributing to testing documentation.
 
-*Tech / Skills:** Manual Testing, Functional Testing, Regression Testing, Test Case Design, Bug Reporting, Test Execution, Test Summary Report, Team Collaboration
+**Tech / Skills:** Manual Testing, Functional Testing, Regression Testing, Test Case Design, Bug Reporting, Test Execution, Test Summary Report, Team Collaboration
 
 ---
 
