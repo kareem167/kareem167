@@ -30,29 +30,29 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 ### Automation
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-* Selenium WebDriver
-* TestNG
-* Page Object Model (POM)
-* Maven
-* Allure Reports
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Allure](https://img.shields.io/badge/Allure%20Reports-2C2D72?style=for-the-badge)
 
 ### API Testing
 
-* Postman
-* REST Assured
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![REST Assured](https://img.shields.io/badge/REST%20Assured-2E8B57?style=for-the-badge)
 
 ### Testing & Management
 
-* JIRA
+![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ### Database
 
-* MySQL
-* SQL
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 ### Development
 
-* Git & GitHub
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ##  Featured Projects
 
@@ -71,7 +71,7 @@ Postman collection for testing Todo API endpoints including user registration, c
 ### 🔹 Manual Testing Projects
 Manual testing work including test cases, test scenarios, bug reports, and test execution for web applications.
 
-#### 🔹 Team Software Testing Project - DEPI Graduation Project
+### 🔹 Team Software Testing Project - DEPI Graduation Project
 Collaborated with a testing team on a DEPI graduation project focused on software testing.
 
 My role focused on manual testing, including writing test cases, creating test scenarios, reporting bugs, executing tests, and contributing to testing documentation.
@@ -86,5 +86,5 @@ My role focused on manual testing, including writing test cases, creating test s
 
 ##  Contact
 
-* LinkedIn: www.linkedin.com/in/kaream-gomaa-9a7313316
-* GitHub: https://github.com/kareem167
+- LinkedIn: [Kareem Gomaa](http://www.linkedin.com/in/kaream-gomaa-9a7313316)
+- GitHub: [kareem167](https://github.com/kareem167)
