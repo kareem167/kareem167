@@ -6,6 +6,13 @@ I'm a Computer Science graduate and Software Tester focused on building reliable
 
 I have hands-on experience with **Manual Testing, UI Automation, API Testing, Test Case Design, Bug Reporting, and Test Automation**.
 
+## About Me
+
+- Interested in software quality, test automation, and API testing
+- Experienced with manual testing and automation testing basics
+- Building projects using Selenium, TestNG, REST Assured, and Postman
+- Practicing real-world testing workflows, bug reporting, and test case design
+
 ##  Testing Skills
 
 * Manual Testing
@@ -51,20 +58,15 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 
 ### 🔹 UI Test Automation
 
-Java + Selenium + TestNG automation framework demonstrating Page Object Model, test execution, assertions, and reporting.
+Automation framework for the QA Cart Todo application using Java, Selenium WebDriver, TestNG, Maven, Allure Reports, and Page Object Model.
 
 ### 🔹 API Test Automation
 
-REST API automation using Java, REST Assured, TestNG, and configuration management.
+API automation project using Java, REST Assured, TestNG, and configuration management to validate REST API workflows.
 
 ### 🔹 API Testing with Postman
 
-API test collection covering requests, assertions, environment variables, pre-request scripts, and response validation.
-
-### 🔹 Manual Testing Projects
-
-Test cases, test scenarios, bug reports, and test execution for web applications.
-
+Postman collection for testing Todo API endpoints including user registration, creating todos, updating todos, deleting todos, and using environment variables.
 
 ##  Currently Improving
 
