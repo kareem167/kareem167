@@ -61,6 +61,8 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 
 Automation framework for the QA Cart Todo application using Java, Selenium WebDriver, TestNG, Maven, Allure Reports, and Page Object Model.
 
+---
+
 ### 🔹 API Test Automation
 
 API automation project using Java, REST Assured, TestNG, and configuration management to validate REST API workflows.
