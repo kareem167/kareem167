@@ -12,6 +12,7 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 - Experienced with manual testing and automation testing basics
 - Building projects using Selenium, TestNG, REST Assured, and Postman
 - Practicing real-world testing workflows, bug reporting, and test case design
+- Collaborated on a DEPI graduation software testing project
 
 ##  Testing Skills
 
