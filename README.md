@@ -33,6 +33,7 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge)
+![Page Object Model](https://img.shields.io/badge/Page%20Object%20Model-6A5ACD?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure%20Reports-2C2D72?style=for-the-badge)
 
@@ -60,6 +61,7 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 ### 🔹 UI Test Automation
 
 Automation framework for the QA Cart Todo application using Java, Selenium WebDriver, TestNG, Maven, Allure Reports, and Page Object Model.
+
 **Tech:** Java, Selenium WebDriver, TestNG, Maven, Allure Reports, POM
 
 ---
@@ -68,16 +70,21 @@ Automation framework for the QA Cart Todo application using Java, Selenium WebDr
 
 API automation project using Java, REST Assured, TestNG, and configuration management to validate REST API workflows.
 
+**Tech:** Java, REST Assured, TestNG, Maven
+
 ---
 
 ### 🔹 API Testing with Postman
 
 Postman collection for testing Todo API endpoints including user registration, creating todos, updating todos, deleting todos, and using environment variables.
+**Tech:** Postman, REST API, JSON, Environment Variables
 
 ---
 
 ### 🔹 Manual Testing Projects
 Manual testing work including test cases, test scenarios, bug reports, and test execution for web applications.
+
+**Tech / Skills:** Manual Testing, Functional Testing, Regression Testing, Test Cases, Test Scenarios, Bug Reports, Test Execution, JIRA
 
 ---
 
@@ -85,6 +92,8 @@ Manual testing work including test cases, test scenarios, bug reports, and test 
 Collaborated with a testing team on a DEPI graduation project focused on software testing.
 
 My role focused on manual testing, including writing test cases, creating test scenarios, reporting bugs, executing tests, and contributing to testing documentation.
+
+*Tech / Skills:** Manual Testing, Functional Testing, Regression Testing, Test Case Design, Bug Reporting, Test Execution, Test Summary Report, Team Collaboration
 
 ---
 
