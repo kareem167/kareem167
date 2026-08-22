@@ -29,7 +29,7 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 
 ### Automation
 
-* Java
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 * Selenium WebDriver
 * TestNG
 * Page Object Model (POM)
@@ -67,6 +67,14 @@ API automation project using Java, REST Assured, TestNG, and configuration manag
 ### 🔹 API Testing with Postman
 
 Postman collection for testing Todo API endpoints including user registration, creating todos, updating todos, deleting todos, and using environment variables.
+
+### 🔹 Manual Testing Projects
+Manual testing work including test cases, test scenarios, bug reports, and test execution for web applications.
+
+#### 🔹 Team Software Testing Project - DEPI Graduation Project
+Collaborated with a testing team on a DEPI graduation project focused on software testing.
+
+My role focused on manual testing, including writing test cases, creating test scenarios, reporting bugs, executing tests, and contributing to testing documentation.
 
 ##  Currently Improving
 
