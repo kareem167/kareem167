@@ -15,15 +15,15 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 
 ##  Testing Skills
 
-* Manual Testing
-* Functional Testing
-* Regression Testing
-* Integration Testing
-* API Testing
-* UI Automation Testing
-* Test Case Design & Execution
-* Bug Reporting
-* Agile / Scrum
+
+| Area | Skills |
+| --- | --- |
+| Manual Testing | Functional Testing, Regression Testing, Integration Testing |
+| API Testing | Postman, REST Assured, JSON, API Validation |
+| Automation Testing | Selenium WebDriver, TestNG, Page Object Model, Maven, Allure Reports |
+| Test Documentation | Test Cases, Test Scenarios, Bug Reports, Test Summary Reports |
+| Process | Agile / Scrum, Test Execution, Defect Tracking |
+
 
 ##  Tools & Technologies
 
