@@ -23,6 +23,7 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 | API Testing | Postman, REST Assured, JSON, API Validation |
 | Automation Testing | Selenium WebDriver, TestNG, Page Object Model, Maven, Allure Reports |
 | Test Documentation | Test Cases, Test Scenarios, Bug Reports, Test Summary Reports |
+| CI/CD              | GitHub Actions 
 | Process | Agile / Scrum, Test Execution, Defect Tracking |
 
 
@@ -33,9 +34,11 @@ I have hands-on experience with **Manual Testing, UI Automation, API Testing, Te
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Page Object Model](https://img.shields.io/badge/Page%20Object%20Model-6A5ACD?style=for-the-badge)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Allure](https://img.shields.io/badge/Allure%20Reports-2C2D72?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### API Testing
 
