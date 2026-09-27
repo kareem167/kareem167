@@ -90,8 +90,6 @@ Postman collection for testing Todo API endpoints, including user registration a
 
 JMeter project for exercising BlazeDemo’s flight-booking journey. It includes reusable booking flows, CSV test data, and smoke, single-purchase, baseline, load, stress, and soak profiles. Results can be saved as JTL files and reviewed with JMeter’s HTML dashboard.
 
-[View the BlazeDemo Performance Testing project](https://github.com/kareem167/blazedemo-performance-testing)
-
 **Technologies:** Apache JMeter, HTTP, CSV Data Set Config, assertions, timers, JTL, HTML dashboard
 
 ---
