@@ -2,6 +2,8 @@
 
 ### Software Tester | Manual Testing | Automation Testing | API Testing | Performance Testing
 
+🔗 **Portfolio:** [kareem167.github.io](https://kareem167.github.io)
+
 I'm a Computer Science graduate and Software Tester interested in building reliable software through thoughtful testing. My experience and projects include manual testing, UI automation, API testing, test design, bug reporting, and performance testing with JMeter.
 
 ## About Me
@@ -115,7 +117,9 @@ Collaborated with a testing team on a DEPI graduation project. My contribution f
 - Mobile testing
 - Security testing
 
-## Contact
+## Portfolio & Contact
 
+- 🌐 Portfolio: [kareem167.github.io](https://kareem167.github.io)
+- 📄 CV: [Download my CV](https://kareem167.github.io/Kareem_Gomaa_Abady_CV.pdf)
 - LinkedIn: [Kareem Gomaa](http://www.linkedin.com/in/kaream-gomaa-9a7313316)
 - GitHub: [kareem167](https://github.com/kareem167)
